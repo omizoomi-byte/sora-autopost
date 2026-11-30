@@ -5,7 +5,8 @@
     "the solar system",
     "famous scientists",
     "the Sahara desert",
-    "the Great Wall of China"
+    "the Great Wall of China",
+    "elephants"
   ],
   "posted": [
     {
@@ -1363,7 +1364,13 @@
       "title": "5 Wild Facts About The Great Wall Of China",
       "video_id": "ORLNeSVubJE",
       "posted_at": "2026-11-28T17:25:02.509621"
+    },
+    {
+      "topic": "elephants",
+      "title": "5 Wild Facts About Elephants",
+      "video_id": "s2md2qmgmZU",
+      "posted_at": "2026-11-30T22:05:11.095579"
     }
   ],
-  "total_posted": 226
+  "total_posted": 227
 }
