@@ -7,7 +7,8 @@
     "the Sahara desert",
     "the Great Wall of China",
     "elephants",
-    "the Amazon rainforest"
+    "the Amazon rainforest",
+    "famous artists"
   ],
   "posted": [
     {
@@ -1377,7 +1378,13 @@
       "title": "5 Wild Facts About The Amazon Rainforest",
       "video_id": "7BK7c4Xi1mw",
       "posted_at": "2026-12-02T06:35:20.617234"
+    },
+    {
+      "topic": "famous artists",
+      "title": "5 Wild Facts About Famous Artists",
+      "video_id": "IX4QwuuN1RU",
+      "posted_at": "2026-12-03T11:04:07.447687"
     }
   ],
-  "total_posted": 228
+  "total_posted": 229
 }
