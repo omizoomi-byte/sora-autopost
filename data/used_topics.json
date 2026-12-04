@@ -8,7 +8,8 @@
     "the Great Wall of China",
     "elephants",
     "the Amazon rainforest",
-    "famous artists"
+    "famous artists",
+    "bananas"
   ],
   "posted": [
     {
@@ -1384,7 +1385,13 @@
       "title": "5 Wild Facts About Famous Artists",
       "video_id": "IX4QwuuN1RU",
       "posted_at": "2026-12-03T11:04:07.447687"
+    },
+    {
+      "topic": "bananas",
+      "title": "5 Wild Facts About Bananas",
+      "video_id": "-KcY03RqGpQ",
+      "posted_at": "2026-12-04T17:46:24.942895"
     }
   ],
-  "total_posted": 229
+  "total_posted": 230
 }
