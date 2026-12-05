@@ -9,7 +9,8 @@
     "elephants",
     "the Amazon rainforest",
     "famous artists",
-    "bananas"
+    "bananas",
+    "World War II"
   ],
   "posted": [
     {
@@ -1391,7 +1392,13 @@
       "title": "5 Wild Facts About Bananas",
       "video_id": "-KcY03RqGpQ",
       "posted_at": "2026-12-04T17:46:24.942895"
+    },
+    {
+      "topic": "World War II",
+      "title": "5 Wild Facts About World War Ii",
+      "video_id": "9rA_o-Eh9tE",
+      "posted_at": "2026-12-05T17:47:20.652511"
     }
   ],
-  "total_posted": 230
+  "total_posted": 231
 }
