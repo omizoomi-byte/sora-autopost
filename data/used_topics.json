@@ -10,7 +10,8 @@
     "the Amazon rainforest",
     "famous artists",
     "bananas",
-    "World War II"
+    "World War II",
+    "deep sea creatures"
   ],
   "posted": [
     {
@@ -1398,7 +1399,13 @@
       "title": "5 Wild Facts About World War Ii",
       "video_id": "9rA_o-Eh9tE",
       "posted_at": "2026-12-05T17:47:20.652511"
+    },
+    {
+      "topic": "deep sea creatures",
+      "title": "5 Wild Facts About Deep Sea Creatures",
+      "video_id": "kLANA5D7YUw",
+      "posted_at": "2026-12-06T17:46:03.014972"
     }
   ],
-  "total_posted": 231
+  "total_posted": 232
 }
