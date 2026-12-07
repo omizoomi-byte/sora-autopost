@@ -11,7 +11,8 @@
     "famous artists",
     "bananas",
     "World War II",
-    "deep sea creatures"
+    "deep sea creatures",
+    "the ocean"
   ],
   "posted": [
     {
@@ -1405,7 +1406,13 @@
       "title": "5 Wild Facts About Deep Sea Creatures",
       "video_id": "kLANA5D7YUw",
       "posted_at": "2026-12-06T17:46:03.014972"
+    },
+    {
+      "topic": "the ocean",
+      "title": "5 Wild Facts About The Ocean",
+      "video_id": "-W8dC3NpuOQ",
+      "posted_at": "2026-12-07T22:32:46.178441"
     }
   ],
-  "total_posted": 232
+  "total_posted": 233
 }
