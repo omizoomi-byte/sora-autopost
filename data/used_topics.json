@@ -13,7 +13,8 @@
     "World War II",
     "deep sea creatures",
     "the ocean",
-    "Olympic Games"
+    "Olympic Games",
+    "volcanoes"
   ],
   "posted": [
     {
@@ -1419,7 +1420,13 @@
       "title": "5 Wild Facts About Olympic Games",
       "video_id": "CaCNf3fFLro",
       "posted_at": "2026-12-08T21:15:53.053481"
+    },
+    {
+      "topic": "volcanoes",
+      "title": "5 Wild Facts About Volcanoes",
+      "video_id": "gW6ZlHL5KCo",
+      "posted_at": "2026-12-09T23:57:42.263053"
     }
   ],
-  "total_posted": 234
+  "total_posted": 235
 }
