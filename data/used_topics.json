@@ -14,7 +14,8 @@
     "deep sea creatures",
     "the ocean",
     "Olympic Games",
-    "volcanoes"
+    "volcanoes",
+    "black holes"
   ],
   "posted": [
     {
@@ -1426,7 +1427,13 @@
       "title": "5 Wild Facts About Volcanoes",
       "video_id": "gW6ZlHL5KCo",
       "posted_at": "2026-12-09T23:57:42.263053"
+    },
+    {
+      "topic": "black holes",
+      "title": "5 Wild Facts About Black Holes",
+      "video_id": "yl3XPdb8TUo",
+      "posted_at": "2026-12-11T02:22:44.169385"
     }
   ],
-  "total_posted": 235
+  "total_posted": 236
 }
