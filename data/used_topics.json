@@ -16,7 +16,8 @@
     "Olympic Games",
     "volcanoes",
     "black holes",
-    "world records"
+    "world records",
+    "space exploration"
   ],
   "posted": [
     {
@@ -1440,7 +1441,13 @@
       "title": "5 Wild Facts About World Records",
       "video_id": "a6izk8yQxOw",
       "posted_at": "2026-12-13T00:58:20.339949"
+    },
+    {
+      "topic": "space exploration",
+      "title": "5 Wild Facts About Space Exploration",
+      "video_id": "hyyyKVW5kLs",
+      "posted_at": "2026-12-16T04:08:03.904464"
     }
   ],
-  "total_posted": 237
+  "total_posted": 238
 }
