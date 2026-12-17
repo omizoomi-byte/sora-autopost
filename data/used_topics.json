@@ -18,7 +18,8 @@
     "black holes",
     "world records",
     "space exploration",
-    "famous inventions"
+    "famous inventions",
+    "sharks"
   ],
   "posted": [
     {
@@ -1454,7 +1455,13 @@
       "title": "5 Wild Facts About Famous Inventions",
       "video_id": "WtNmAx0oass",
       "posted_at": "2026-12-16T19:24:14.310803"
+    },
+    {
+      "topic": "sharks",
+      "title": "5 Wild Facts About Sharks",
+      "video_id": "7fjqA_eiW6E",
+      "posted_at": "2026-12-17T15:41:01.663430"
     }
   ],
-  "total_posted": 239
+  "total_posted": 240
 }
