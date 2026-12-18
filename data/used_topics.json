@@ -19,7 +19,8 @@
     "world records",
     "space exploration",
     "famous inventions",
-    "sharks"
+    "sharks",
+    "wild animals"
   ],
   "posted": [
     {
@@ -1461,7 +1462,13 @@
       "title": "5 Wild Facts About Sharks",
       "video_id": "7fjqA_eiW6E",
       "posted_at": "2026-12-17T15:41:01.663430"
+    },
+    {
+      "topic": "wild animals",
+      "title": "5 Wild Facts About Wild Animals",
+      "video_id": "JRAkA43Nv9k",
+      "posted_at": "2026-12-18T15:38:52.256697"
     }
   ],
-  "total_posted": 240
+  "total_posted": 241
 }
