@@ -21,7 +21,8 @@
     "famous inventions",
     "sharks",
     "wild animals",
-    "extreme weather"
+    "extreme weather",
+    "penguins"
   ],
   "posted": [
     {
@@ -1475,7 +1476,13 @@
       "title": "5 Wild Facts About Extreme Weather",
       "video_id": "zvQOaMIqZ30",
       "posted_at": "2026-12-19T14:55:26.264770"
+    },
+    {
+      "topic": "penguins",
+      "title": "5 Wild Facts About Penguins",
+      "video_id": "v-x4ENwIzZ0",
+      "posted_at": "2026-12-20T15:06:11.191955"
     }
   ],
-  "total_posted": 242
+  "total_posted": 243
 }
