@@ -22,7 +22,8 @@
     "sharks",
     "wild animals",
     "extreme weather",
-    "penguins"
+    "penguins",
+    "cats"
   ],
   "posted": [
     {
@@ -1482,7 +1483,13 @@
       "title": "5 Wild Facts About Penguins",
       "video_id": "v-x4ENwIzZ0",
       "posted_at": "2026-12-20T15:06:11.191955"
+    },
+    {
+      "topic": "cats",
+      "title": "5 Wild Facts About Cats",
+      "video_id": "q2usZiZ7si0",
+      "posted_at": "2026-12-21T18:41:07.966123"
     }
   ],
-  "total_posted": 243
+  "total_posted": 244
 }
