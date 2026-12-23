@@ -23,7 +23,8 @@
     "wild animals",
     "extreme weather",
     "penguins",
-    "cats"
+    "cats",
+    "football/soccer"
   ],
   "posted": [
     {
@@ -1489,7 +1490,13 @@
       "title": "5 Wild Facts About Cats",
       "video_id": "q2usZiZ7si0",
       "posted_at": "2026-12-21T18:41:07.966123"
+    },
+    {
+      "topic": "football/soccer",
+      "title": "5 Wild Facts About Football/Soccer",
+      "video_id": "jrL0AbdBkvo",
+      "posted_at": "2026-12-23T16:26:03.526809"
     }
   ],
-  "total_posted": 244
+  "total_posted": 245
 }
