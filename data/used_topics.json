@@ -24,7 +24,8 @@
     "extreme weather",
     "penguins",
     "cats",
-    "football/soccer"
+    "football/soccer",
+    "Formula 1 racing"
   ],
   "posted": [
     {
@@ -1496,7 +1497,13 @@
       "title": "5 Wild Facts About Football/Soccer",
       "video_id": "jrL0AbdBkvo",
       "posted_at": "2026-12-23T16:26:03.526809"
+    },
+    {
+      "topic": "Formula 1 racing",
+      "title": "5 Wild Facts About Formula 1 Racing",
+      "video_id": "88dthfkgs8s",
+      "posted_at": "2026-12-24T16:12:08.444641"
     }
   ],
-  "total_posted": 245
+  "total_posted": 246
 }
