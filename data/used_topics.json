@@ -25,7 +25,8 @@
     "penguins",
     "cats",
     "football/soccer",
-    "Formula 1 racing"
+    "Formula 1 racing",
+    "the Amazon river"
   ],
   "posted": [
     {
@@ -1503,7 +1504,13 @@
       "title": "5 Wild Facts About Formula 1 Racing",
       "video_id": "88dthfkgs8s",
       "posted_at": "2026-12-24T16:12:08.444641"
+    },
+    {
+      "topic": "the Amazon river",
+      "title": "5 Wild Facts About The Amazon River",
+      "video_id": "eECmXpy1FWw",
+      "posted_at": "2026-12-25T16:16:55.591342"
     }
   ],
-  "total_posted": 246
+  "total_posted": 247
 }
