@@ -26,7 +26,8 @@
     "cats",
     "football/soccer",
     "Formula 1 racing",
-    "the Amazon river"
+    "the Amazon river",
+    "ancient Egypt"
   ],
   "posted": [
     {
@@ -1510,7 +1511,13 @@
       "title": "5 Wild Facts About The Amazon River",
       "video_id": "eECmXpy1FWw",
       "posted_at": "2026-12-25T16:16:55.591342"
+    },
+    {
+      "topic": "ancient Egypt",
+      "title": "5 Wild Facts About Ancient Egypt",
+      "video_id": "JxBsqa8gfhY",
+      "posted_at": "2026-12-26T15:38:27.028843"
     }
   ],
-  "total_posted": 247
+  "total_posted": 248
 }
