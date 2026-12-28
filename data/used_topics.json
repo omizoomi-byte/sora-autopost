@@ -28,7 +28,8 @@
     "Formula 1 racing",
     "the Amazon river",
     "ancient Egypt",
-    "diamonds"
+    "diamonds",
+    "Mars"
   ],
   "posted": [
     {
@@ -1524,7 +1525,13 @@
       "title": "5 Wild Facts About Diamonds",
       "video_id": "Fdnl8FVNMsg",
       "posted_at": "2026-12-27T15:58:54.452553"
+    },
+    {
+      "topic": "Mars",
+      "title": "5 Wild Facts About Mars",
+      "video_id": "bgVr-PXHVgU",
+      "posted_at": "2026-12-28T19:48:40.191489"
     }
   ],
-  "total_posted": 249
+  "total_posted": 250
 }
